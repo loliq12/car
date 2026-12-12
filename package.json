@@ -1,0 +1,17 @@
+{
+  "name": "apex-nitro-3d",
+  "version": "3.0.0",
+  "description": "Apex Nitro 3D Racing Game",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static web bundle ready'",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

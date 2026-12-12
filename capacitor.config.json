@@ -1,0 +1,14 @@
+{
+  "appId": "com.apexnitro.racing3d",
+  "appName": "Apex Nitro 3D",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
